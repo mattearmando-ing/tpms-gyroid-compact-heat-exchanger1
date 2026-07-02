@@ -38,7 +38,7 @@ The work follows a complete engineering workflow:
 
 
 ## 📄 Full Report
-For a detailed description of the analytical models, mesh independence study, and transient thermal analysis, please refer to the [Full Project Report](docs/TPMS_Gyroid_Heat_Exchanger_Full_Report.pdf).
+For a detailed description of the analytical models, mesh independence study, and transient thermal analysis, please refer to the [Full Project Report](main/TPMS_Gyroid_Heat_Exchanger.pdf).
 
 ---
 
